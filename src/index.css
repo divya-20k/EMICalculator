@@ -1,0 +1,23 @@
+.inpts{
+  display: flex;
+  flex-direction: column;
+  width: 80vw;
+  margin: 10px;
+}
+.inpts input  {
+  padding: 2px;
+ border-radius: 5px;
+}
+.emi_downpayment_container{
+   width: 80vw;
+  margin: 20px 10px;
+  display: flex;
+  flex-direction: column;
+}
+.emi_downpayment_container input{
+  width: 100%;
+}
+.labels{
+  display: flex;
+  justify-content: space-between;
+}
